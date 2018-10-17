@@ -1,6 +1,4 @@
 v2.1.0:
-* All items in the [basic framework] milestone should be finished.
-* CPU memory pointers need to be working
-* interrupt system should be functional
+* All items in the [basic framework](https://github.com/SBTCVM/SBTCVM-Gen2-9/milestone/1) milestone should be finished.
 
 _Note: This roadmap is incomplete, and should be used as a general guide only._ 

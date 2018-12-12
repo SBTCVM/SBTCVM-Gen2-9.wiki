@@ -7,4 +7,7 @@
 * **SSTNPL:** an advanced, goto-label-subroutine-based, abstracted, mathematics-centric, language with static 2-axis tables (with writable cells) and named integer variables, along with various conditional instructions, range iterators, random numbers, and extensive TTY support. Also Features in-line SBTCVM assembly support for the more brave.
 * **Various demos. Including games!** including an interactive maze engine!
 * **serial TTY emulation:** powered by a custom-built ternary text encoding called SBTCVM-BTT2. Pygame frontend features TTY color support.
+
+### pygame frontend only
 * **Vector Plotter:** a nice vector-based mode provides easy drawing, with 19,683 colors!
+* **Mouse Device:** all display modes feature support for a simple mouse device.

@@ -1,5 +1,5 @@
 
-![SBTCVM Gen 2-9 mascot icon](https://github.com/SBTCVM/SBTCVM-Gen2-9/blob/master/VMSYSTEM/GFX/icon64.png)
+![SBTCVM Gen 2-9 mascot icon](https://github.com/SBTCVM/SBTCVM-Gen2-9/blob/master/vmsystem/GFX/icon64.png)
 
 ### Markdown Documentation:
 - [Getting Started](https://github.com/SBTCVM/SBTCVM-Gen2-9/blob/master/guide.md) A nice introduction to get new users started with using SBTCVM.

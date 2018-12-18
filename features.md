@@ -10,4 +10,4 @@
 
 ### pygame frontend only
 * **Vector Plotter:** a nice vector-based mode provides easy drawing, with 19,683 colors!
-* **Mouse Device:** all display modes feature support for a simple mouse device.
+* **Mouse Device:** all display modes feature support for a simple, 3-button mouse device. (with scroll wheel)

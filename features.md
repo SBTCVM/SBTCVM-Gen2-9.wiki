@@ -7,6 +7,7 @@
 * **SSTNPL:** an advanced, goto-label-subroutine-based, abstracted, mathematics-centric, language with static 2-axis tables (with writable cells) and named integer variables, along with various conditional instructions, range iterators, random numbers, and extensive TTY support. Also Features in-line SBTCVM assembly support for the more brave.
 * **Various demos. Including games!** including an interactive maze engine!
 * **serial TTY emulation:** powered by a custom-built ternary text encoding called SBTCVM-BTT2. Pygame frontend features TTY color support.
+* **Sound Chip emulation:** 4-voice, stereo, polyphonic sound. with included musicengine music playback system. _works in all frontends if pygame is installed._ [powered by fssynthlib](https://github.com/ThomasTheSpaceFox/Floored-Square-Simple-Synth/wiki/fssynthlib)
 
 ### pygame frontend only
 * **Vector Plotter:** a nice vector-based mode provides easy drawing, with 19,683 colors!

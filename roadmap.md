@@ -4,7 +4,6 @@ v2.1.0:
 Not sure when:
 * **rewrite of curses frontend.** It's buggy, and not intuitive in the slightest.
   * proper 25x81 terminal emulation. perhaps output warning message when terminal is too small.
-  * **ideal:** add a quit key combination that doesn't interfere with text input. _this could work around the obscure bug where running curses frontend from xas shell breaks terminals for some odd reason._
   * drop the status area. its no longer needed.
   * **optional:** look into ways to properly emulate extended color support using 256 and 24bit color escape codes. _(Ensure this is controlled by a setting.  Needed escape codes can cause junk to be outputted in some terminals.)_
 

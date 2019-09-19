@@ -6,6 +6,7 @@ Not sure when:
   * proper 25x81 terminal emulation. perhaps output warning message when terminal is too small.
   * drop the status area. its no longer needed.
   * **optional:** look into ways to properly emulate extended color support using 256 and 24bit color escape codes. _(Ensure this is controlled by a setting.  Needed escape codes can cause junk to be outputted in some terminals.)_
+  * **optional:** mouse support? _(ideally the sort that works in a terminal emulator. if extra libraries needed, ensure the mouse simply disables if said libraries are not found!)_
 
 * **Balanced ternary floating point in CPU** (9-trit exponent, 9-trit significand.)
   * **needs:** libbaltcalc will need support _(via a new **btfloat** class)_ for balanced ternary floating point. including taking separate significand and exponent as arguments, providing separate significand and exponent via methods, providing string representation, and (obviously) 2-way conversion from decimal floating points. along with appropriate integration with the existing integer implementation **btint**

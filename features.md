@@ -15,7 +15,8 @@
   * advanced module infrastructure
   * function-like text `macro` system
   * inline assembler support
-* **Various demos. Including games!** including an interactive maze engine!
+  * plenty of example code, including SBTCVM-DOS (`dos`), and SBTCVM `bench`
+* **Lots of bundled programs & demos.**
 * **serial TTY emulation:** powered by a custom-built ternary text encoding called SBTCVM-BTT2. Pygame frontend features TTY color support.
 * **Sound Chip emulation:** 2x (one per CPU) 4-voice, stereo, polyphonic sound. with included musicengine music playback system. _works in all frontends if pygame is installed._ [powered by fssynthlib](https://github.com/ThomasTheSpaceFox/Floored-Square-Simple-Synth/wiki/fssynthlib)
 
